@@ -32,7 +32,7 @@ Concretely:
 - **A recorded, permitted correction path** for the cases where a change is legitimate (a mistyped course, a miscounted batch), ⭐ **with the original value retained** — the LE31 quality bar is *"reported, never repaired"*.
 - **A regression test** that asserts the rule holds, and that asserts a legitimate correction still works and is recorded.
 
-**Out of scope (v1):**
+## Out of scope
 
 - **`order_item.menu_item_id`.** That is **feature 537** — filed. ⭐ **This slice is a *different column*; see *Open questions* 1.**
 - **`visit.party_size`.** Feature **533**. **`visit.table_id`.** Feature **538**. **`visit.server_id`.** Feature **539**. **`visit.opened_at` / `closed_at`.** Features **542** / **428**. **`batch.prepared_at` / `expires_at`.** Feature **543**. **`shift.opened_at` / `closed_at`.** Feature **544**.

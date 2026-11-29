@@ -35,7 +35,7 @@ Concretely:
 - **A regression test** that sweeps the half-cent carts and asserts the identity holds. ⭐ **The test must include at least one cart that FAILS against the current file** — the parent measured three.
 - **A recorded statement** of which figure is derived from the other two.
 
-**Out of scope (v1):**
+## Out of scope
 
 - **The tax rate and where it lives.** Feature **481** (*"the waiter screen computes tax from a literal"*) and feature **408** (*"the tax rate has no home"*). **This slice does not change the rate and does not move it to a server setting.** ⭐ **The literal `0.10` stays exactly where it is.**
 - **The float-arithmetic defect itself.** Feature **465** — *"the shipped mock-up computes money in JavaScript floats"*. **465 owns the representation (integer cents).** ⭐ **This slice does not convert to cents, does not change the arithmetic, and does not change `toFixed`'s rounding mode.** **See *Open questions* 1 — this is the neighbour whose wording must not be confused with this defect.**

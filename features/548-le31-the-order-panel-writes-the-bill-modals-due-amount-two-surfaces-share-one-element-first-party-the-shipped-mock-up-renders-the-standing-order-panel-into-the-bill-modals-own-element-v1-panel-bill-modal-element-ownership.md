@@ -40,7 +40,7 @@ Concretely:
 - **A regression assertion** that enumerates the DOM ids each shipped handler writes and fails if any id is written by more than one handler.
 - **A recorded statement** of which surface is authoritative for the due amount, and why.
 
-**Out of scope (v1):**
+## Out of scope
 
 - **The money arithmetic.** Features **465 / 408 / 481 / 410**. This slice is about *who writes which element*, not about how a number is computed.
 - **The displayed-vs-recorded tip divergence.** That is **feature 480** — a different defect in a different pair of call sites (the modal's open handler vs the modal's confirm handler). **See *Open questions* 1 — this is the neighbour whose wording must not be confused with this defect.**
