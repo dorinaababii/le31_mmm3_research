@@ -1,5 +1,7 @@
 # Feature 565 — The waiter screen seats seven children at a table for two and prints it on the floor card: the shipped seat form checks the adults and never checks the children
 
+> **Slug:** `le31-the-waiter-screen-seats-seven-children-at-a-table-for-two`  ·  **HANDOFF:** `specs/le31-the-waiter-screen-seats-seven-children-at-a-table-for-two-HANDOFF.md`
+
 > **Pick C of Daily Brainstorm 2026-12-02 (the 115th daily-brainstorm pass).** **FIRST-PARTY, read from LE31's own shipped surface and proved by EXECUTION under `node` on 2026-12-02.**
 >
 > `index.html` — the shipped waiter surface, **31,096 bytes / 720 lines**, mounted at `/` by `backend/app/main.py`.
@@ -55,7 +57,7 @@ Make the shipped seat form refuse a party whose three numbers contradict each ot
 - **A browser-side check that runs before the party is written**, so the waiter sees the error **before** the mock table is mutated.
 - **A regression check** that fails on today's `index.html` and passes on the fixed one — ⭐ **executed against the extracted shipped handler, the same way the parent proved the defect.**
 
-**Explicitly NOT in scope:**
+## Out of scope
 
 - **Any change to `backend/app/routers/tables.py`.** ⭐ **The API is the authority and it is already correct on the composition rule** (feature **423**) and on `adults < 1`. This slice changes **no Python file.** ⭐ **This is feature 466's own boundary, restated: *"The API is the authority; the form must catch up."***
 - **Any change to feature 423's router rule.** It exists and it is correct.

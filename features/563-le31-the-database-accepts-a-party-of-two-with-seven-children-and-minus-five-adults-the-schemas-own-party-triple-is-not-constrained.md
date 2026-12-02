@@ -1,5 +1,7 @@
 # Feature 563 — The database accepts a party of two with seven children and minus five adults: the schema's own party triple is not constrained
 
+> **Slug:** `le31-the-database-accepts-a-party-of-two-with-seven-children-and-minus-five-adults`  ·  **HANDOFF:** `specs/le31-the-database-accepts-a-party-of-two-with-seven-children-and-minus-five-adults-HANDOFF.md`
+
 > **Pick A of Daily Brainstorm 2026-12-02 (the 115th daily-brainstorm pass).** **FIRST-PARTY, read from LE31's own schema and proved by EXECUTION on 2026-12-02.**
 >
 > `backend/app/models.py` — the shipped schema. **`class Visit`**, three columns:
@@ -68,7 +70,7 @@ Make the database refuse a party whose three numbers contradict each other, so t
 
 **Implement them as one rule or two; implement BOTH.**
 
-**Explicitly NOT in scope:**
+## Out of scope
 
 - **Any change to feature 423's router rule.** It exists, it is correct, and it is the friendly surface. **This slice adds the second layer underneath it, not a replacement.**
 - **Any change to feature 466's form bounds.** That slice owns the shipped seat form's `min`/`max` and the browser-side check. **Not touched.**

@@ -1,5 +1,7 @@
 # Feature 564 — A dish can be moved to another table's bill: the order line's own visit is a rewritable column with no owner
 
+> **Slug:** `le31-a-dish-can-be-moved-to-another-table-s-bill`  ·  **HANDOFF:** `specs/le31-a-dish-can-be-moved-to-another-table-s-bill-HANDOFF.md`
+
 > **Pick B of Daily Brainstorm 2026-12-02 (the 115th daily-brainstorm pass).** **FIRST-PARTY, read from LE31's own schema and proved by EXECUTION on 2026-12-02.**
 >
 > `backend/app/models.py` — the shipped schema:
@@ -57,7 +59,7 @@ Make the database refuse to re-point an order line at a different visit, so that
 - **A regression test** that asserts: a line cannot be re-pointed at another visit; a line created against a visit keeps that visit; a line created against a **non-existent** visit is refused by the foreign key (and the constraint is **vacuously true** for a row whose visit does not exist).
 - **A note in `PROJECT_CHARTER.md`** — one sentence — that an order line belongs to the visit it was ordered on, for its whole life.
 
-**Explicitly NOT in scope:**
+## Out of scope
 
 - **Any change to `order_item.menu_item_id`.** That is feature **537** — filed, and its own *Out of scope* lists `order_item.visit_id`? ⭐ **NO — 537's out-of-scope list enumerates every other column and never names `visit_id`.** ⭐ **That omission is the reason this slice exists**, and it is recorded in *Evidence*.
 - **Any change to `order_item.qty`.** Features **456** and **531**.
