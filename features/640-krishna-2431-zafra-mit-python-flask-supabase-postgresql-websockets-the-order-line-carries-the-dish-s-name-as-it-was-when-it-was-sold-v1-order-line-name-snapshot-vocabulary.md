@@ -32,7 +32,9 @@ Concretely, four outcomes:
 - ⭐ **The explicit boundary with each of the four neighbours** (444, 449, 438, 596) — see *Out of scope*.
 - ⭐ **A recorded note that the artifact is a ★1, licence-null, 5,726 KB Flask/Supabase hobby project** — ⭐ **so a future pass does not cite it as a field-tested rule from a production restaurant.**
 
-**Out of scope:**
+
+## Out of scope
+
 
 - ⭐ **Any schema change.** No `dish_name`, no `name_snapshot`, no `menu_item_name_at_sale`. ⭐ **The column does not exist and this feature does not add it.**
 - ⭐ **The price half of the artifact's snapshot.** ⭐ **That is features 444 and 449.** ⭐ **Feature 449's Scope, verbatim: *"Keep the line's price **a snapshot** — feature **444**'s property, unchanged."* ⭐ **The price's provenance is 449; the price's change history is 444. This contract does not restate, narrow or re-open either.**

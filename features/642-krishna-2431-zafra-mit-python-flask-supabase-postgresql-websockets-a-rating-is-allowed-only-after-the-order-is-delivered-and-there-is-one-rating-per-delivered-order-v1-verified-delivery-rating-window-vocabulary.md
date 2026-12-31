@@ -32,7 +32,9 @@ Concretely, four outcomes:
 - ⭐ **The explicit boundary with each of the four neighbours** (22, 328, 636, 461) — see *Out of scope*.
 - ⭐ **A recorded note that the artifact is a ★1, licence-null, 5,726 KB Flask/Supabase hobby project** — ⭐ **so a future pass does not cite it as a field-tested rule from a production restaurant.**
 
-**Out of scope:**
+
+## Out of scope
+
 
 - ⭐ **Any schema change.** No `Rating` table, no `rating`, no `score`, no `review`, no `delivered_at`, no `delivered` state. ⭐ **None of these exist and this feature does not add them.**
 - ⭐ **Whether LE31 should have ratings at all.** ⭐ **It should not, in v1 — and this contract does not argue that it should.** ⭐ **The rule is recorded because the corpus's *vocabulary* should not silently omit a distinction it will meet again.**

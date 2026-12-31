@@ -32,7 +32,9 @@ Concretely, four outcomes:
 - ⭐ **The explicit boundary with each of the four neighbours** (394, 379, 430, 502) — see *Out of scope*.
 - ⭐ **A recorded note that the artifact is a ★0, licence-null, Next.js/MongoDB project whose README also warns that `npm audit` reports security advisories** — ⭐ **so a future pass does not cite it as a field-tested rule.**
 
-**Out of scope:**
+
+## Out of scope
+
 
 - ⭐ **Any schema change.** No `Order` table, no `order_status`, no `cancelled_at`, no `rejected_at`, no `cancelled_by`. ⭐ **None of these exist and this feature does not add them.**
 - ⭐ **How a line's status may change.** ⭐ **That is feature 394** (*"guarded state transition primitive"* — *"no DB constraints and `OrderItem.status` has no write site"*) — ⭐ **394 owns the *transition*; this contract owns the *window* and *who may act inside it*.** ⭐ **The two must not be merged: a guarded transition says *this change is legal*; a window says *this change is legal only until that point*.**
